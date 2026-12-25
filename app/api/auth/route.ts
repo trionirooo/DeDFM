@@ -1,0 +1,1 @@
+import {NextResponse} from "next/server";export async function POST(){const res=NextResponse.json({ok:true,user:{name:"Гость DeDFM"}});res.cookies.set("dedfm_token","demo-session",{httpOnly:true,sameSite:"lax",path:"/",maxAge:60*60*24*30});return res;}export async function DELETE(){const res=NextResponse.json({ok:true});res.cookies.delete("dedfm_token");return res;}

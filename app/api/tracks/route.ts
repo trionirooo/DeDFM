@@ -1,0 +1,2 @@
+import {NextRequest,NextResponse} from "next/server";import {getDB,paginate} from "@/lib/db";
+export async function GET(req:NextRequest){const db=await getDB();const page=Math.max(1,Number(req.nextUrl.searchParams.get("page")||1));const limit=Math.min(30,Math.max(1,Number(req.nextUrl.searchParams.get("limit")||15)));const channel=req.nextUrl.searchParams.get("channel")||"all";let items=[...db.tracks].sort((a:any,b:any)=>b.sort-a.sort);if(channel!=="all")items=items.filter((t:any)=>t.channelId===channel);return NextResponse.json(paginate(items,page,limit));}

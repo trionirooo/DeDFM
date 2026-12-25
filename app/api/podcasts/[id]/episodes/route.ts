@@ -1,0 +1,1 @@
+import {NextResponse} from "next/server";import {getDB} from "@/lib/db";export async function GET(_:Request,{params}:{params:Promise<{id:string}>}){const {id}=await params;const db=await getDB();const items=db.episodes[id];if(!items)return NextResponse.json({error:"Not found"}, {status:404});return NextResponse.json({items,hasMore:false});}

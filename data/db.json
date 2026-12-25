@@ -1,0 +1,971 @@
+{
+  "channels": [
+    {
+      "id": "main",
+      "name": "DeDFM Main",
+      "icon": "/icons/main.svg"
+    },
+    {
+      "id": "chill",
+      "name": "DeDFM Chill",
+      "icon": "/icons/chill.svg"
+    },
+    {
+      "id": "club",
+      "name": "DeDFM Club",
+      "icon": "/icons/club.svg"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "t1",
+      "time": "05:18",
+      "title": "Midnight Drive",
+      "artist": "DeDFM Collective",
+      "duration": 190,
+      "cover": "/covers/t1.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 1000
+    },
+    {
+      "id": "t2",
+      "time": "05:16",
+      "title": "Neon Pulse",
+      "artist": "DeDFM Sound",
+      "duration": 207,
+      "cover": "/covers/t2.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 999
+    },
+    {
+      "id": "t3",
+      "time": "05:14",
+      "title": "Frostbite",
+      "artist": "DeDFM Crew",
+      "duration": 224,
+      "cover": "/covers/t3.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 998
+    },
+    {
+      "id": "t4",
+      "time": "05:12",
+      "title": "Velvet Sky",
+      "artist": "DeDFM Radio",
+      "duration": 241,
+      "cover": "/covers/t4.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 997
+    },
+    {
+      "id": "t5",
+      "time": "05:10",
+      "title": "Echo Chamber",
+      "artist": "DeDFM Lab",
+      "duration": 258,
+      "cover": "/covers/t5.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 996
+    },
+    {
+      "id": "t6",
+      "time": "05:08",
+      "title": "Afterglow",
+      "artist": "DeDFM Collective",
+      "duration": 200,
+      "cover": "/covers/t6.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 995
+    },
+    {
+      "id": "t7",
+      "time": "05:06",
+      "title": "City Lights",
+      "artist": "DeDFM Sound",
+      "duration": 217,
+      "cover": "/covers/t7.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 994
+    },
+    {
+      "id": "t8",
+      "time": "05:04",
+      "title": "Slow Motion",
+      "artist": "DeDFM Crew",
+      "duration": 234,
+      "cover": "/covers/t8.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 993
+    },
+    {
+      "id": "t9",
+      "time": "05:02",
+      "title": "Golden Hour",
+      "artist": "DeDFM Radio",
+      "duration": 251,
+      "cover": "/covers/t9.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 992
+    },
+    {
+      "id": "t10",
+      "time": "05:00",
+      "title": "Night Runner",
+      "artist": "DeDFM Lab",
+      "duration": 193,
+      "cover": "/covers/t10.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 991
+    },
+    {
+      "id": "t11",
+      "time": "05:58",
+      "title": "Blue Horizon",
+      "artist": "DeDFM Collective",
+      "duration": 210,
+      "cover": "/covers/t11.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 990
+    },
+    {
+      "id": "t12",
+      "time": "05:56",
+      "title": "Electric Heart",
+      "artist": "DeDFM Sound",
+      "duration": 227,
+      "cover": "/covers/t12.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 989
+    },
+    {
+      "id": "t13",
+      "time": "05:54",
+      "title": "Lost Frequencies",
+      "artist": "DeDFM Crew",
+      "duration": 244,
+      "cover": "/covers/t13.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 988
+    },
+    {
+      "id": "t14",
+      "time": "05:52",
+      "title": "Parallel Lines",
+      "artist": "DeDFM Radio",
+      "duration": 261,
+      "cover": "/covers/t14.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 987
+    },
+    {
+      "id": "t15",
+      "time": "05:50",
+      "title": "Nocturne",
+      "artist": "DeDFM Lab",
+      "duration": 203,
+      "cover": "/covers/t15.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 986
+    },
+    {
+      "id": "t16",
+      "time": "05:48",
+      "title": "Silver Lining",
+      "artist": "DeDFM Collective",
+      "duration": 220,
+      "cover": "/covers/t16.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 985
+    },
+    {
+      "id": "t17",
+      "time": "05:46",
+      "title": "Deep Current",
+      "artist": "DeDFM Sound",
+      "duration": 237,
+      "cover": "/covers/t17.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 984
+    },
+    {
+      "id": "t18",
+      "time": "05:44",
+      "title": "Open Skies",
+      "artist": "DeDFM Crew",
+      "duration": 254,
+      "cover": "/covers/t18.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 983
+    },
+    {
+      "id": "t19",
+      "time": "05:42",
+      "title": "Last Dance",
+      "artist": "DeDFM Radio",
+      "duration": 196,
+      "cover": "/covers/t19.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 982
+    },
+    {
+      "id": "t20",
+      "time": "05:40",
+      "title": "Moonlight",
+      "artist": "DeDFM Lab",
+      "duration": 213,
+      "cover": "/covers/t20.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 981
+    },
+    {
+      "id": "t21",
+      "time": "05:38",
+      "title": "Static Dreams",
+      "artist": "DeDFM Collective",
+      "duration": 230,
+      "cover": "/covers/t21.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 980
+    },
+    {
+      "id": "t22",
+      "time": "05:36",
+      "title": "Northern Lights",
+      "artist": "DeDFM Sound",
+      "duration": 247,
+      "cover": "/covers/t22.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 979
+    },
+    {
+      "id": "t23",
+      "time": "05:34",
+      "title": "Soft Focus",
+      "artist": "DeDFM Crew",
+      "duration": 264,
+      "cover": "/covers/t23.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 978
+    },
+    {
+      "id": "t24",
+      "time": "05:32",
+      "title": "Wildfire",
+      "artist": "DeDFM Radio",
+      "duration": 206,
+      "cover": "/covers/t24.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 977
+    },
+    {
+      "id": "t25",
+      "time": "05:30",
+      "title": "Gravity",
+      "artist": "DeDFM Lab",
+      "duration": 223,
+      "cover": "/covers/t25.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 976
+    },
+    {
+      "id": "t26",
+      "time": "05:28",
+      "title": "Ocean Floor",
+      "artist": "DeDFM Collective",
+      "duration": 240,
+      "cover": "/covers/t26.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 975
+    },
+    {
+      "id": "t27",
+      "time": "05:26",
+      "title": "Dream State",
+      "artist": "DeDFM Sound",
+      "duration": 257,
+      "cover": "/covers/t27.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 974
+    },
+    {
+      "id": "t28",
+      "time": "05:24",
+      "title": "Heartbeat",
+      "artist": "DeDFM Crew",
+      "duration": 199,
+      "cover": "/covers/t28.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 973
+    },
+    {
+      "id": "t29",
+      "time": "05:22",
+      "title": "Sunset Avenue",
+      "artist": "DeDFM Radio",
+      "duration": 216,
+      "cover": "/covers/t29.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 972
+    },
+    {
+      "id": "t30",
+      "time": "05:20",
+      "title": "Infinite Loop",
+      "artist": "DeDFM Lab",
+      "duration": 233,
+      "cover": "/covers/t30.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 971
+    },
+    {
+      "id": "t31",
+      "time": "05:18",
+      "title": "Midnight Drive",
+      "artist": "DeDFM Collective",
+      "duration": 250,
+      "cover": "/covers/t31.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 970
+    },
+    {
+      "id": "t32",
+      "time": "05:16",
+      "title": "Neon Pulse",
+      "artist": "DeDFM Sound",
+      "duration": 192,
+      "cover": "/covers/t32.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 969
+    },
+    {
+      "id": "t33",
+      "time": "05:14",
+      "title": "Frostbite",
+      "artist": "DeDFM Crew",
+      "duration": 209,
+      "cover": "/covers/t33.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 968
+    },
+    {
+      "id": "t34",
+      "time": "05:12",
+      "title": "Velvet Sky",
+      "artist": "DeDFM Radio",
+      "duration": 226,
+      "cover": "/covers/t34.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 967
+    },
+    {
+      "id": "t35",
+      "time": "05:10",
+      "title": "Echo Chamber",
+      "artist": "DeDFM Lab",
+      "duration": 243,
+      "cover": "/covers/t35.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 966
+    },
+    {
+      "id": "t36",
+      "time": "05:08",
+      "title": "Afterglow",
+      "artist": "DeDFM Collective",
+      "duration": 260,
+      "cover": "/covers/t36.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 965
+    },
+    {
+      "id": "t37",
+      "time": "05:06",
+      "title": "City Lights",
+      "artist": "DeDFM Sound",
+      "duration": 202,
+      "cover": "/covers/t37.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 964
+    },
+    {
+      "id": "t38",
+      "time": "05:04",
+      "title": "Slow Motion",
+      "artist": "DeDFM Crew",
+      "duration": 219,
+      "cover": "/covers/t38.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 963
+    },
+    {
+      "id": "t39",
+      "time": "05:02",
+      "title": "Golden Hour",
+      "artist": "DeDFM Radio",
+      "duration": 236,
+      "cover": "/covers/t39.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 962
+    },
+    {
+      "id": "t40",
+      "time": "05:00",
+      "title": "Night Runner",
+      "artist": "DeDFM Lab",
+      "duration": 253,
+      "cover": "/covers/t40.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 961
+    },
+    {
+      "id": "t41",
+      "time": "05:58",
+      "title": "Blue Horizon",
+      "artist": "DeDFM Collective",
+      "duration": 195,
+      "cover": "/covers/t41.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 960
+    },
+    {
+      "id": "t42",
+      "time": "05:56",
+      "title": "Electric Heart",
+      "artist": "DeDFM Sound",
+      "duration": 212,
+      "cover": "/covers/t42.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 959
+    },
+    {
+      "id": "t43",
+      "time": "05:54",
+      "title": "Lost Frequencies",
+      "artist": "DeDFM Crew",
+      "duration": 229,
+      "cover": "/covers/t43.jpg",
+      "channel": "DeDFM Main",
+      "channelId": "main",
+      "sort": 958
+    },
+    {
+      "id": "t44",
+      "time": "05:52",
+      "title": "Parallel Lines",
+      "artist": "DeDFM Radio",
+      "duration": 246,
+      "cover": "/covers/t44.jpg",
+      "channel": "DeDFM Chill",
+      "channelId": "chill",
+      "sort": 957
+    },
+    {
+      "id": "t45",
+      "time": "05:50",
+      "title": "Nocturne",
+      "artist": "DeDFM Lab",
+      "duration": 263,
+      "cover": "/covers/t45.jpg",
+      "channel": "DeDFM Club",
+      "channelId": "club",
+      "sort": 956
+    }
+  ],
+  "newReleases": [
+    {
+      "id": "n1",
+      "title": "Aurora",
+      "artist": "DeDFM Collective",
+      "duration": 205,
+      "cover": "/covers/n1.jpg",
+      "channelId": "main",
+      "channel": "DeDFM Main"
+    },
+    {
+      "id": "n2",
+      "title": "Glass City",
+      "artist": "DeDFM Sound",
+      "duration": 218,
+      "cover": "/covers/n2.jpg",
+      "channelId": "chill",
+      "channel": "DeDFM Chill"
+    },
+    {
+      "id": "n3",
+      "title": "Parallel",
+      "artist": "DeDFM Crew",
+      "duration": 231,
+      "cover": "/covers/n3.jpg",
+      "channelId": "club",
+      "channel": "DeDFM Club"
+    },
+    {
+      "id": "n4",
+      "title": "Slow Burn",
+      "artist": "DeDFM Radio",
+      "duration": 244,
+      "cover": "/covers/n4.jpg",
+      "channelId": "main",
+      "channel": "DeDFM Main"
+    },
+    {
+      "id": "n5",
+      "title": "Daybreak",
+      "artist": "DeDFM Lab",
+      "duration": 257,
+      "cover": "/covers/n5.jpg",
+      "channelId": "chill",
+      "channel": "DeDFM Chill"
+    },
+    {
+      "id": "n6",
+      "title": "Night Bloom",
+      "artist": "DeDFM Collective",
+      "duration": 270,
+      "cover": "/covers/n6.jpg",
+      "channelId": "club",
+      "channel": "DeDFM Club"
+    },
+    {
+      "id": "n7",
+      "title": "Aurora",
+      "artist": "DeDFM Sound",
+      "duration": 283,
+      "cover": "/covers/n7.jpg",
+      "channelId": "main",
+      "channel": "DeDFM Main"
+    },
+    {
+      "id": "n8",
+      "title": "Glass City",
+      "artist": "DeDFM Crew",
+      "duration": 206,
+      "cover": "/covers/n8.jpg",
+      "channelId": "chill",
+      "channel": "DeDFM Chill"
+    },
+    {
+      "id": "n9",
+      "title": "Parallel",
+      "artist": "DeDFM Radio",
+      "duration": 219,
+      "cover": "/covers/n9.jpg",
+      "channelId": "club",
+      "channel": "DeDFM Club"
+    },
+    {
+      "id": "n10",
+      "title": "Slow Burn",
+      "artist": "DeDFM Lab",
+      "duration": 232,
+      "cover": "/covers/n10.jpg",
+      "channelId": "main",
+      "channel": "DeDFM Main"
+    },
+    {
+      "id": "n11",
+      "title": "Daybreak",
+      "artist": "DeDFM Collective",
+      "duration": 245,
+      "cover": "/covers/n11.jpg",
+      "channelId": "chill",
+      "channel": "DeDFM Chill"
+    },
+    {
+      "id": "n12",
+      "title": "Night Bloom",
+      "artist": "DeDFM Sound",
+      "duration": 258,
+      "cover": "/covers/n12.jpg",
+      "channelId": "club",
+      "channel": "DeDFM Club"
+    },
+    {
+      "id": "n13",
+      "title": "Aurora",
+      "artist": "DeDFM Crew",
+      "duration": 271,
+      "cover": "/covers/n13.jpg",
+      "channelId": "main",
+      "channel": "DeDFM Main"
+    },
+    {
+      "id": "n14",
+      "title": "Glass City",
+      "artist": "DeDFM Radio",
+      "duration": 284,
+      "cover": "/covers/n14.jpg",
+      "channelId": "chill",
+      "channel": "DeDFM Chill"
+    },
+    {
+      "id": "n15",
+      "title": "Parallel",
+      "artist": "DeDFM Lab",
+      "duration": 207,
+      "cover": "/covers/n15.jpg",
+      "channelId": "club",
+      "channel": "DeDFM Club"
+    },
+    {
+      "id": "n16",
+      "title": "Slow Burn",
+      "artist": "DeDFM Collective",
+      "duration": 220,
+      "cover": "/covers/n16.jpg",
+      "channelId": "main",
+      "channel": "DeDFM Main"
+    },
+    {
+      "id": "n17",
+      "title": "Daybreak",
+      "artist": "DeDFM Sound",
+      "duration": 233,
+      "cover": "/covers/n17.jpg",
+      "channelId": "chill",
+      "channel": "DeDFM Chill"
+    },
+    {
+      "id": "n18",
+      "title": "Night Bloom",
+      "artist": "DeDFM Crew",
+      "duration": 246,
+      "cover": "/covers/n18.jpg",
+      "channelId": "club",
+      "channel": "DeDFM Club"
+    },
+    {
+      "id": "n19",
+      "title": "Aurora",
+      "artist": "DeDFM Radio",
+      "duration": 259,
+      "cover": "/covers/n19.jpg",
+      "channelId": "main",
+      "channel": "DeDFM Main"
+    },
+    {
+      "id": "n20",
+      "title": "Glass City",
+      "artist": "DeDFM Lab",
+      "duration": 272,
+      "cover": "/covers/n20.jpg",
+      "channelId": "chill",
+      "channel": "DeDFM Chill"
+    },
+    {
+      "id": "n21",
+      "title": "Parallel",
+      "artist": "DeDFM Collective",
+      "duration": 285,
+      "cover": "/covers/n21.jpg",
+      "channelId": "club",
+      "channel": "DeDFM Club"
+    },
+    {
+      "id": "n22",
+      "title": "Slow Burn",
+      "artist": "DeDFM Sound",
+      "duration": 208,
+      "cover": "/covers/n22.jpg",
+      "channelId": "main",
+      "channel": "DeDFM Main"
+    },
+    {
+      "id": "n23",
+      "title": "Daybreak",
+      "artist": "DeDFM Crew",
+      "duration": 221,
+      "cover": "/covers/n23.jpg",
+      "channelId": "chill",
+      "channel": "DeDFM Chill"
+    },
+    {
+      "id": "n24",
+      "title": "Night Bloom",
+      "artist": "DeDFM Radio",
+      "duration": 234,
+      "cover": "/covers/n24.jpg",
+      "channelId": "club",
+      "channel": "DeDFM Club"
+    },
+    {
+      "id": "n25",
+      "title": "Aurora",
+      "artist": "DeDFM Lab",
+      "duration": 247,
+      "cover": "/covers/n25.jpg",
+      "channelId": "main",
+      "channel": "DeDFM Main"
+    },
+    {
+      "id": "n26",
+      "title": "Glass City",
+      "artist": "DeDFM Collective",
+      "duration": 260,
+      "cover": "/covers/n26.jpg",
+      "channelId": "chill",
+      "channel": "DeDFM Chill"
+    },
+    {
+      "id": "n27",
+      "title": "Parallel",
+      "artist": "DeDFM Sound",
+      "duration": 273,
+      "cover": "/covers/n27.jpg",
+      "channelId": "club",
+      "channel": "DeDFM Club"
+    },
+    {
+      "id": "n28",
+      "title": "Slow Burn",
+      "artist": "DeDFM Crew",
+      "duration": 286,
+      "cover": "/covers/n28.jpg",
+      "channelId": "main",
+      "channel": "DeDFM Main"
+    },
+    {
+      "id": "n29",
+      "title": "Daybreak",
+      "artist": "DeDFM Radio",
+      "duration": 209,
+      "cover": "/covers/n29.jpg",
+      "channelId": "chill",
+      "channel": "DeDFM Chill"
+    }
+  ],
+  "podcasts": [
+    {
+      "id": "club",
+      "title": "DeDFM Club",
+      "description": "Танцевальный микс от DeDFM. Каждую среду в 21:00 по МСК",
+      "cover": "/covers/p1.jpg",
+      "episodesCount": 12
+    },
+    {
+      "id": "afterhours",
+      "title": "DeDFM Afterhours",
+      "description": "Ночная сторона электронной музыки и разговоры без спешки.",
+      "cover": "/covers/p2.jpg",
+      "episodesCount": 8
+    },
+    {
+      "id": "frequency",
+      "title": "Частота DeDFM",
+      "description": "Истории артистов, новые релизы и музыка из первых рук.",
+      "cover": "/covers/p3.jpg",
+      "episodesCount": 6
+    }
+  ],
+  "episodes": {
+    "club": [
+      {
+        "id": "club-e12",
+        "title": "Выпуск #12 — DeDFM Club",
+        "date": "09.12.2024",
+        "duration": 3644
+      },
+      {
+        "id": "club-e11",
+        "title": "Выпуск #11 — DeDFM Club",
+        "date": "10.12.2024",
+        "duration": 3607
+      },
+      {
+        "id": "club-e10",
+        "title": "Выпуск #10 — DeDFM Club",
+        "date": "11.12.2024",
+        "duration": 3570
+      },
+      {
+        "id": "club-e9",
+        "title": "Выпуск #9 — DeDFM Club",
+        "date": "12.12.2024",
+        "duration": 3533
+      },
+      {
+        "id": "club-e8",
+        "title": "Выпуск #8 — DeDFM Club",
+        "date": "13.12.2024",
+        "duration": 3496
+      },
+      {
+        "id": "club-e7",
+        "title": "Выпуск #7 — DeDFM Club",
+        "date": "14.12.2024",
+        "duration": 3459
+      },
+      {
+        "id": "club-e6",
+        "title": "Выпуск #6 — DeDFM Club",
+        "date": "15.12.2024",
+        "duration": 3422
+      },
+      {
+        "id": "club-e5",
+        "title": "Выпуск #5 — DeDFM Club",
+        "date": "16.12.2024",
+        "duration": 3385
+      },
+      {
+        "id": "club-e4",
+        "title": "Выпуск #4 — DeDFM Club",
+        "date": "17.12.2024",
+        "duration": 3348
+      },
+      {
+        "id": "club-e3",
+        "title": "Выпуск #3 — DeDFM Club",
+        "date": "18.12.2024",
+        "duration": 3311
+      },
+      {
+        "id": "club-e2",
+        "title": "Выпуск #2 — DeDFM Club",
+        "date": "19.12.2024",
+        "duration": 3274
+      },
+      {
+        "id": "club-e1",
+        "title": "Выпуск #1 — DeDFM Club",
+        "date": "20.12.2024",
+        "duration": 3237
+      }
+    ],
+    "afterhours": [
+      {
+        "id": "afterhours-e8",
+        "title": "Выпуск #8 — DeDFM Afterhours",
+        "date": "13.12.2024",
+        "duration": 3496
+      },
+      {
+        "id": "afterhours-e7",
+        "title": "Выпуск #7 — DeDFM Afterhours",
+        "date": "14.12.2024",
+        "duration": 3459
+      },
+      {
+        "id": "afterhours-e6",
+        "title": "Выпуск #6 — DeDFM Afterhours",
+        "date": "15.12.2024",
+        "duration": 3422
+      },
+      {
+        "id": "afterhours-e5",
+        "title": "Выпуск #5 — DeDFM Afterhours",
+        "date": "16.12.2024",
+        "duration": 3385
+      },
+      {
+        "id": "afterhours-e4",
+        "title": "Выпуск #4 — DeDFM Afterhours",
+        "date": "17.12.2024",
+        "duration": 3348
+      },
+      {
+        "id": "afterhours-e3",
+        "title": "Выпуск #3 — DeDFM Afterhours",
+        "date": "18.12.2024",
+        "duration": 3311
+      },
+      {
+        "id": "afterhours-e2",
+        "title": "Выпуск #2 — DeDFM Afterhours",
+        "date": "19.12.2024",
+        "duration": 3274
+      },
+      {
+        "id": "afterhours-e1",
+        "title": "Выпуск #1 — DeDFM Afterhours",
+        "date": "20.12.2024",
+        "duration": 3237
+      }
+    ],
+    "frequency": [
+      {
+        "id": "frequency-e6",
+        "title": "Выпуск #6 — Частота DeDFM",
+        "date": "15.12.2024",
+        "duration": 3422
+      },
+      {
+        "id": "frequency-e5",
+        "title": "Выпуск #5 — Частота DeDFM",
+        "date": "16.12.2024",
+        "duration": 3385
+      },
+      {
+        "id": "frequency-e4",
+        "title": "Выпуск #4 — Частота DeDFM",
+        "date": "17.12.2024",
+        "duration": 3348
+      },
+      {
+        "id": "frequency-e3",
+        "title": "Выпуск #3 — Частота DeDFM",
+        "date": "18.12.2024",
+        "duration": 3311
+      },
+      {
+        "id": "frequency-e2",
+        "title": "Выпуск #2 — Частота DeDFM",
+        "date": "19.12.2024",
+        "duration": 3274
+      },
+      {
+        "id": "frequency-e1",
+        "title": "Выпуск #1 — Частота DeDFM",
+        "date": "20.12.2024",
+        "duration": 3237
+      }
+    ]
+  },
+  "favorites": [
+    "t1",
+    "t4",
+    "t9"
+  ]
+}
